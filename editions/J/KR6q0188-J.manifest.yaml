@@ -1,0 +1,88 @@
+canonical_identifier: bkk:krp/KR6q0188/J/v1
+canonical_location: https://kanripo.org/bkk/KR6q0188/J/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 寒山子詩集
+  identifiers:
+    krp: KR6q0188
+    cbeta: J20nB103
+    cbeta_old_id: J20nB103
+    authorityid: CA0005799
+    json_key: JB103
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J20/J20nB103.xml
+    old_id: J20nB103
+  edition:
+    short: J
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0188_000-J.yaml, hash: 'sha256:9d3ec69c46d974f037c94f866a00124c328c10a21fe1a7165ccc150773439a62'}
+  - {seq: 1, filename: KR6q0188_001-J.yaml, hash: 'sha256:cf160a4ab2b621a0587fbaa1242775a5089fdd90b9d484c8ee607ae2b483b7a7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0188_000-J.markers.yaml, hash: 'sha256:5badbc2f17e3460d46b518651d5b0e9cb004f90e72518b827e683b45f1dd3c09'}
+  - {seq: 1, role: markers, filename: assets/KR6q0188_001-J.markers.yaml, hash: 'sha256:21061a1dd298bce5d62fdff77cf8cbca003e365c41d03c6f64064eff46754923'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0188_J_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 寒山子詩集序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0188_J_000-mulu-2
+    span:
+    - front
+    - 1030
+    - 1030
+  label: 寒山詩序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0188_J_001-juan-start
+    span:
+    - body
+    - 0
+    - 15218
+  label: 寒山子詩集
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0188_J_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 寒山詩
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0188_J_001-mulu-2
+    span:
+    - body
+    - 13064
+    - 13064
+  label: 拾得詩附
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0188_J_001-mulu-3
+    span:
+    - body
+    - 15031
+    - 15031
+  label: 豐干詩附
+  type: mulu
+  level: 1
+hash: sha256:5675a7243865b36b26c9dada32f31df1c7a556af292a67e855830121bbe01cb9
