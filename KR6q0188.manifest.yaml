@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0188/v1
 canonical_location: https://kanripo.org/bkk/KR6q0188/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 寒山子詩集
   identifiers:
@@ -21,11 +21,11 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0188_000.yaml, hash: 'sha256:9d3ec69c46d974f037c94f866a00124c328c10a21fe1a7165ccc150773439a62'}
-  - {seq: 1, filename: KR6q0188_001.yaml, hash: 'sha256:cf160a4ab2b621a0587fbaa1242775a5089fdd90b9d484c8ee607ae2b483b7a7'}
+  - {seq: 0, filename: KR6q0188_000.yaml, hash: 'sha256:dbf7d4a67f82810b6a5b439c3008f37142c036af6b32e5c68a29471bab8162ac'}
+  - {seq: 1, filename: KR6q0188_001.yaml, hash: 'sha256:a5e37abe5fc786c25898a59d9d719bb7e489f521536e0ecbb415195184da482e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0188_000.markers.yaml, hash: 'sha256:94f6f7e7176d8049c3559098946b76a0d615281c670d76c5bbb3bce2501d17aa'}
-  - {seq: 1, role: markers, filename: assets/KR6q0188_001.markers.yaml, hash: 'sha256:7271b0fed2166c29ee8839c9bf7539b4ec93f2b70ab3f772a2a28b3619027c93'}
+  - {seq: 0, role: markers, filename: assets/KR6q0188_000.markers.yaml, hash: 'sha256:5a28fff652171341549e00e37d37c5ad8cb03c683268a0f33a5dd1c4a02ed9cb'}
+  - {seq: 1, role: markers, filename: assets/KR6q0188_001.markers.yaml, hash: 'sha256:1389a4cd0e3a1fbaa98a12e9f05ab0c9f155fd7ec13b2d472db9346395637dd3'}
 table_of_contents:
 - ref:
     seq: 0
@@ -87,4 +87,7 @@ table_of_contents:
   label: 豐干詩附
   type: mulu
   level: 1
-hash: sha256:e9fd3cff9eabf4a522263cd1ca8fb640892835c44aea4fe36441e7db229c36a4
+hash: sha256:661668932043114c2faca4ce4fc767e52931719c035fc9b4e5c220c567d4763a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
