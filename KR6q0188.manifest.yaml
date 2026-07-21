@@ -21,17 +21,17 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0188_000.yaml, hash: 'sha256:dbf7d4a67f82810b6a5b439c3008f37142c036af6b32e5c68a29471bab8162ac'}
+  - {seq: 0, filename: KR6q0188_000.yaml, hash: 'sha256:e89983fd633a3db4443c7a670c47bbe0e7b51043020454c70da1628a2b29da0c'}
   - {seq: 1, filename: KR6q0188_001.yaml, hash: 'sha256:a5e37abe5fc786c25898a59d9d719bb7e489f521536e0ecbb415195184da482e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0188_000.markers.yaml, hash: 'sha256:5a28fff652171341549e00e37d37c5ad8cb03c683268a0f33a5dd1c4a02ed9cb'}
+  - {seq: 0, role: markers, filename: assets/KR6q0188_000.markers.yaml, hash: 'sha256:4c098600b62cbd6b05125f8a001b1597dbe1fab533858eb38583dcaf0705be60'}
   - {seq: 1, role: markers, filename: assets/KR6q0188_001.markers.yaml, hash: 'sha256:1389a4cd0e3a1fbaa98a12e9f05ab0c9f155fd7ec13b2d472db9346395637dd3'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0188_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 寒山子詩集序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0188_J_000-mulu-2
     span:
-    - front
+    - body
     - 1030
     - 1030
   label: 寒山詩序
@@ -87,7 +87,7 @@ table_of_contents:
   label: 豐干詩附
   type: mulu
   level: 1
-hash: sha256:661668932043114c2faca4ce4fc767e52931719c035fc9b4e5c220c567d4763a
+hash: sha256:c19b5620b234973dcb4cea42faeec496e3991268dea952eb4361862c55b4bfad
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
